@@ -36,7 +36,7 @@ const milk = makeColors({
         'surface-2': '#f8f2ec',
         'text-primary': '#120c08',
         'text-secondary': '#1e1610',
-        'text-muted': '#2a2018',
+        'text-muted': '#8c7b6f',
       },
     },
   },
